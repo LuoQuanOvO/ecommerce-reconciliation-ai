@@ -1,0 +1,19 @@
+# Python cache & env
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+
+# Local SQLite binary (rebuilt via scripts/01_generate_data.py)
+data/ecommerce.db
+
+# Local execution logs & Office temp lock files
+output/*.log
+~$*.xlsx
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

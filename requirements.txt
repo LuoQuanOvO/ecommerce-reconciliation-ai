@@ -1,0 +1,11 @@
+# 跨境电商对账系统依赖清单（Python 3.12.4 已验证）
+# 安装：pip install -r requirements.txt
+pandas>=2.2.2
+numpy>=1.26.4
+openpyxl>=3.1.2
+pyecharts>=2.1.0
+jinja2>=3.1.4
+
+# 可选依赖：仅当设置了 DEEPSEEK_API_KEY 且需要 AI 生成日报时使用。
+# 未安装 / 无 Key 时，scripts/05_ai_daily_report.py 会自动降级为内置结构化模板，主流程不受影响。
+openai>=1.40.0
