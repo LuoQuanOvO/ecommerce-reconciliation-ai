@@ -1,0 +1,1305 @@
+{
+  "meta": {
+    "generated_at": "2026-11-28T21:00:11",
+    "period_start": "2026-09-01",
+    "period_end": "2026-11-30",
+    "currency": "CNY",
+    "channels": [
+      "Amazon",
+      "Ozon",
+      "独立站"
+    ],
+    "seed": 20261123,
+    "engine": "sql+python",
+    "metrics_version": "v1.2"
+  },
+  "kpis": {
+    "order_cnt_total": 5000,
+    "order_cnt_paid": 4400,
+    "order_cnt_cancelled": 250,
+    "order_cnt_refunded": 350,
+    "sku_cnt": 40,
+    "gmv_paid": 3545691.21,
+    "cogs": 1991050.33,
+    "commission_total": 320391.04,
+    "received_total": 3219429.34,
+    "received_total_all": 3231181.21,
+    "ad_cost_total": 966434.75,
+    "net_profit": 267815.09,
+    "net_margin_rate": 0.0755,
+    "refund_rate": 0.07,
+    "settlement_gap_total": 5870.83,
+    "overall_acos": 0.3443,
+    "overall_roi": 2.9043,
+    "overall_cvr": 0.0209,
+    "anomaly_cnt_total": 90,
+    "anomaly_amt_total": 44626.26,
+    "stockout_sku_cnt": 8,
+    "warning_sku_cnt": 6,
+    "slow_loss_sku_cnt": 6,
+    "attributed_gmv_total": 2806813.66
+  },
+  "channel_metrics": [
+    {
+      "channel": "Amazon",
+      "order_cnt_paid": 1998,
+      "gmv": 1610741.33,
+      "cogs": 902156.23,
+      "commission": 162022.52,
+      "ad_cost": 320796.02,
+      "net_profit": 225766.56,
+      "net_margin_rate": 0.1402,
+      "acos": 0.3578,
+      "cvr": 0.0202
+    },
+    {
+      "channel": "Ozon",
+      "order_cnt_paid": 1439,
+      "gmv": 1140758.29,
+      "cogs": 640691.53,
+      "commission": 130659.83,
+      "ad_cost": 321222.81,
+      "net_profit": 48184.12,
+      "net_margin_rate": 0.0422,
+      "acos": 0.3302,
+      "cvr": 0.0215
+    },
+    {
+      "channel": "独立站",
+      "order_cnt_paid": 963,
+      "gmv": 794191.59,
+      "cogs": 448202.57,
+      "commission": 27708.69,
+      "ad_cost": 324415.92,
+      "net_profit": -6135.59,
+      "net_margin_rate": -0.0077,
+      "acos": 0.3461,
+      "cvr": 0.021
+    }
+  ],
+  "daily_trend": [
+    {
+      "date": "2026-09-01",
+      "order_cnt_paid": 33,
+      "gmv_paid": 21431.56,
+      "refund_cnt": 2,
+      "payment_cnt": 0,
+      "received_amount": 0.0,
+      "received_amount_matched": 0.0,
+      "ad_cost": 8943.08
+    },
+    {
+      "date": "2026-09-02",
+      "order_cnt_paid": 29,
+      "gmv_paid": 19148.82,
+      "refund_cnt": 4,
+      "payment_cnt": 3,
+      "received_amount": 550.57,
+      "received_amount_matched": 550.57,
+      "ad_cost": 8074.1
+    },
+    {
+      "date": "2026-09-03",
+      "order_cnt_paid": 37,
+      "gmv_paid": 34416.64,
+      "refund_cnt": 4,
+      "payment_cnt": 7,
+      "received_amount": 8190.84,
+      "received_amount_matched": 7879.32,
+      "ad_cost": 6827.15
+    },
+    {
+      "date": "2026-09-04",
+      "order_cnt_paid": 36,
+      "gmv_paid": 33498.32,
+      "refund_cnt": 3,
+      "payment_cnt": 16,
+      "received_amount": 9225.25,
+      "received_amount_matched": 9225.25,
+      "ad_cost": 7831.94
+    },
+    {
+      "date": "2026-09-05",
+      "order_cnt_paid": 49,
+      "gmv_paid": 31378.72,
+      "refund_cnt": 7,
+      "payment_cnt": 17,
+      "received_amount": 14236.23,
+      "received_amount_matched": 14236.23,
+      "ad_cost": 12378.72
+    },
+    {
+      "date": "2026-09-06",
+      "order_cnt_paid": 40,
+      "gmv_paid": 28484.01,
+      "refund_cnt": 7,
+      "payment_cnt": 30,
+      "received_amount": 17796.26,
+      "received_amount_matched": 17796.26,
+      "ad_cost": 11904.21
+    },
+    {
+      "date": "2026-09-07",
+      "order_cnt_paid": 41,
+      "gmv_paid": 33726.46,
+      "refund_cnt": 6,
+      "payment_cnt": 41,
+      "received_amount": 34043.13,
+      "received_amount_matched": 34043.13,
+      "ad_cost": 16548.31
+    },
+    {
+      "date": "2026-09-08",
+      "order_cnt_paid": 31,
+      "gmv_paid": 24880.52,
+      "refund_cnt": 2,
+      "payment_cnt": 32,
+      "received_amount": 19993.2,
+      "received_amount_matched": 19993.2,
+      "ad_cost": 6748.74
+    },
+    {
+      "date": "2026-09-09",
+      "order_cnt_paid": 25,
+      "gmv_paid": 15973.66,
+      "refund_cnt": 0,
+      "payment_cnt": 39,
+      "received_amount": 22447.58,
+      "received_amount_matched": 22447.58,
+      "ad_cost": 13117.05
+    },
+    {
+      "date": "2026-09-10",
+      "order_cnt_paid": 35,
+      "gmv_paid": 28645.46,
+      "refund_cnt": 2,
+      "payment_cnt": 36,
+      "received_amount": 24563.4,
+      "received_amount_matched": 24563.4,
+      "ad_cost": 9526.75
+    },
+    {
+      "date": "2026-09-11",
+      "order_cnt_paid": 39,
+      "gmv_paid": 34249.04,
+      "refund_cnt": 3,
+      "payment_cnt": 35,
+      "received_amount": 18274.48,
+      "received_amount_matched": 17892.84,
+      "ad_cost": 9548.68
+    },
+    {
+      "date": "2026-09-12",
+      "order_cnt_paid": 45,
+      "gmv_paid": 55673.64,
+      "refund_cnt": 2,
+      "payment_cnt": 33,
+      "received_amount": 23883.23,
+      "received_amount_matched": 23883.23,
+      "ad_cost": 16222.43
+    },
+    {
+      "date": "2026-09-13",
+      "order_cnt_paid": 48,
+      "gmv_paid": 35891.5,
+      "refund_cnt": 2,
+      "payment_cnt": 38,
+      "received_amount": 22356.64,
+      "received_amount_matched": 22356.64,
+      "ad_cost": 5316.56
+    },
+    {
+      "date": "2026-09-14",
+      "order_cnt_paid": 27,
+      "gmv_paid": 18233.47,
+      "refund_cnt": 5,
+      "payment_cnt": 42,
+      "received_amount": 35331.34,
+      "received_amount_matched": 35331.34,
+      "ad_cost": 7546.62
+    },
+    {
+      "date": "2026-09-15",
+      "order_cnt_paid": 27,
+      "gmv_paid": 26364.1,
+      "refund_cnt": 1,
+      "payment_cnt": 39,
+      "received_amount": 38025.04,
+      "received_amount_matched": 38025.04,
+      "ad_cost": 10468.8
+    },
+    {
+      "date": "2026-09-16",
+      "order_cnt_paid": 34,
+      "gmv_paid": 22663.13,
+      "refund_cnt": 2,
+      "payment_cnt": 30,
+      "received_amount": 18316.69,
+      "received_amount_matched": 18316.69,
+      "ad_cost": 11047.25
+    },
+    {
+      "date": "2026-09-17",
+      "order_cnt_paid": 37,
+      "gmv_paid": 20787.99,
+      "refund_cnt": 3,
+      "payment_cnt": 33,
+      "received_amount": 30652.75,
+      "received_amount_matched": 30652.75,
+      "ad_cost": 9409.24
+    },
+    {
+      "date": "2026-09-18",
+      "order_cnt_paid": 48,
+      "gmv_paid": 39567.25,
+      "refund_cnt": 0,
+      "payment_cnt": 36,
+      "received_amount": 29748.23,
+      "received_amount_matched": 29748.23,
+      "ad_cost": 7016.03
+    },
+    {
+      "date": "2026-09-19",
+      "order_cnt_paid": 50,
+      "gmv_paid": 44338.92,
+      "refund_cnt": 6,
+      "payment_cnt": 36,
+      "received_amount": 27107.47,
+      "received_amount_matched": 27107.47,
+      "ad_cost": 9924.0
+    },
+    {
+      "date": "2026-09-20",
+      "order_cnt_paid": 51,
+      "gmv_paid": 35518.97,
+      "refund_cnt": 6,
+      "payment_cnt": 42,
+      "received_amount": 32687.22,
+      "received_amount_matched": 32181.53,
+      "ad_cost": 9383.4
+    },
+    {
+      "date": "2026-09-21",
+      "order_cnt_paid": 51,
+      "gmv_paid": 51706.35,
+      "refund_cnt": 4,
+      "payment_cnt": 34,
+      "received_amount": 27648.26,
+      "received_amount_matched": 27648.26,
+      "ad_cost": 12910.45
+    },
+    {
+      "date": "2026-09-22",
+      "order_cnt_paid": 49,
+      "gmv_paid": 28616.26,
+      "refund_cnt": 1,
+      "payment_cnt": 47,
+      "received_amount": 28058.78,
+      "received_amount_matched": 28058.78,
+      "ad_cost": 8290.97
+    },
+    {
+      "date": "2026-09-23",
+      "order_cnt_paid": 35,
+      "gmv_paid": 32799.19,
+      "refund_cnt": 1,
+      "payment_cnt": 52,
+      "received_amount": 29802.37,
+      "received_amount_matched": 29802.37,
+      "ad_cost": 10671.46
+    },
+    {
+      "date": "2026-09-24",
+      "order_cnt_paid": 45,
+      "gmv_paid": 35027.22,
+      "refund_cnt": 4,
+      "payment_cnt": 40,
+      "received_amount": 43989.59,
+      "received_amount_matched": 40085.16,
+      "ad_cost": 10663.33
+    },
+    {
+      "date": "2026-09-25",
+      "order_cnt_paid": 36,
+      "gmv_paid": 27196.94,
+      "refund_cnt": 2,
+      "payment_cnt": 49,
+      "received_amount": 29601.59,
+      "received_amount_matched": 29601.59,
+      "ad_cost": 10613.04
+    },
+    {
+      "date": "2026-09-26",
+      "order_cnt_paid": 46,
+      "gmv_paid": 43517.96,
+      "refund_cnt": 4,
+      "payment_cnt": 46,
+      "received_amount": 38446.44,
+      "received_amount_matched": 38446.44,
+      "ad_cost": 9709.32
+    },
+    {
+      "date": "2026-09-27",
+      "order_cnt_paid": 52,
+      "gmv_paid": 36297.43,
+      "refund_cnt": 6,
+      "payment_cnt": 37,
+      "received_amount": 20737.91,
+      "received_amount_matched": 20737.91,
+      "ad_cost": 10953.23
+    },
+    {
+      "date": "2026-09-28",
+      "order_cnt_paid": 33,
+      "gmv_paid": 24918.13,
+      "refund_cnt": 6,
+      "payment_cnt": 48,
+      "received_amount": 40002.01,
+      "received_amount_matched": 40002.01,
+      "ad_cost": 15791.85
+    },
+    {
+      "date": "2026-09-29",
+      "order_cnt_paid": 40,
+      "gmv_paid": 35801.1,
+      "refund_cnt": 0,
+      "payment_cnt": 47,
+      "received_amount": 33276.03,
+      "received_amount_matched": 32256.65,
+      "ad_cost": 14175.66
+    },
+    {
+      "date": "2026-09-30",
+      "order_cnt_paid": 38,
+      "gmv_paid": 35048.6,
+      "refund_cnt": 3,
+      "payment_cnt": 37,
+      "received_amount": 24469.69,
+      "received_amount_matched": 24469.69,
+      "ad_cost": 15404.05
+    },
+    {
+      "date": "2026-10-01",
+      "order_cnt_paid": 33,
+      "gmv_paid": 26894.73,
+      "refund_cnt": 3,
+      "payment_cnt": 32,
+      "received_amount": 24476.67,
+      "received_amount_matched": 24476.67,
+      "ad_cost": 14116.96
+    },
+    {
+      "date": "2026-10-02",
+      "order_cnt_paid": 37,
+      "gmv_paid": 35501.74,
+      "refund_cnt": 1,
+      "payment_cnt": 44,
+      "received_amount": 31246.64,
+      "received_amount_matched": 31246.64,
+      "ad_cost": 7604.36
+    },
+    {
+      "date": "2026-10-03",
+      "order_cnt_paid": 52,
+      "gmv_paid": 42369.67,
+      "refund_cnt": 5,
+      "payment_cnt": 51,
+      "received_amount": 36604.48,
+      "received_amount_matched": 36604.48,
+      "ad_cost": 14735.99
+    },
+    {
+      "date": "2026-10-04",
+      "order_cnt_paid": 43,
+      "gmv_paid": 23489.39,
+      "refund_cnt": 5,
+      "payment_cnt": 35,
+      "received_amount": 32054.76,
+      "received_amount_matched": 32054.76,
+      "ad_cost": 14139.45
+    },
+    {
+      "date": "2026-10-05",
+      "order_cnt_paid": 32,
+      "gmv_paid": 22614.59,
+      "refund_cnt": 5,
+      "payment_cnt": 39,
+      "received_amount": 33926.42,
+      "received_amount_matched": 33926.42,
+      "ad_cost": 5779.53
+    },
+    {
+      "date": "2026-10-06",
+      "order_cnt_paid": 35,
+      "gmv_paid": 30756.46,
+      "refund_cnt": 1,
+      "payment_cnt": 43,
+      "received_amount": 28172.13,
+      "received_amount_matched": 27573.33,
+      "ad_cost": 9376.03
+    },
+    {
+      "date": "2026-10-07",
+      "order_cnt_paid": 49,
+      "gmv_paid": 25972.56,
+      "refund_cnt": 4,
+      "payment_cnt": 35,
+      "received_amount": 19544.66,
+      "received_amount_matched": 19544.66,
+      "ad_cost": 13364.84
+    },
+    {
+      "date": "2026-10-08",
+      "order_cnt_paid": 39,
+      "gmv_paid": 34279.59,
+      "refund_cnt": 7,
+      "payment_cnt": 35,
+      "received_amount": 35340.43,
+      "received_amount_matched": 35340.43,
+      "ad_cost": 6474.9
+    },
+    {
+      "date": "2026-10-09",
+      "order_cnt_paid": 54,
+      "gmv_paid": 45793.51,
+      "refund_cnt": 5,
+      "payment_cnt": 41,
+      "received_amount": 23185.99,
+      "received_amount_matched": 23185.99,
+      "ad_cost": 11887.38
+    },
+    {
+      "date": "2026-10-10",
+      "order_cnt_paid": 52,
+      "gmv_paid": 46770.83,
+      "refund_cnt": 3,
+      "payment_cnt": 50,
+      "received_amount": 33918.6,
+      "received_amount_matched": 33918.6,
+      "ad_cost": 6123.5
+    },
+    {
+      "date": "2026-10-11",
+      "order_cnt_paid": 62,
+      "gmv_paid": 40174.17,
+      "refund_cnt": 5,
+      "payment_cnt": 43,
+      "received_amount": 29278.62,
+      "received_amount_matched": 29278.62,
+      "ad_cost": 7822.95
+    },
+    {
+      "date": "2026-10-12",
+      "order_cnt_paid": 46,
+      "gmv_paid": 36540.42,
+      "refund_cnt": 3,
+      "payment_cnt": 58,
+      "received_amount": 33207.15,
+      "received_amount_matched": 33207.15,
+      "ad_cost": 17649.53
+    },
+    {
+      "date": "2026-10-13",
+      "order_cnt_paid": 42,
+      "gmv_paid": 41748.68,
+      "refund_cnt": 3,
+      "payment_cnt": 52,
+      "received_amount": 32703.28,
+      "received_amount_matched": 32703.28,
+      "ad_cost": 12532.67
+    },
+    {
+      "date": "2026-10-14",
+      "order_cnt_paid": 44,
+      "gmv_paid": 36314.58,
+      "refund_cnt": 4,
+      "payment_cnt": 44,
+      "received_amount": 30480.34,
+      "received_amount_matched": 29448.35,
+      "ad_cost": 8737.06
+    },
+    {
+      "date": "2026-10-15",
+      "order_cnt_paid": 42,
+      "gmv_paid": 34394.23,
+      "refund_cnt": 5,
+      "payment_cnt": 44,
+      "received_amount": 39538.81,
+      "received_amount_matched": 39538.81,
+      "ad_cost": 12328.16
+    },
+    {
+      "date": "2026-10-16",
+      "order_cnt_paid": 44,
+      "gmv_paid": 47411.65,
+      "refund_cnt": 3,
+      "payment_cnt": 45,
+      "received_amount": 31269.43,
+      "received_amount_matched": 31269.43,
+      "ad_cost": 12782.39
+    },
+    {
+      "date": "2026-10-17",
+      "order_cnt_paid": 46,
+      "gmv_paid": 40335.69,
+      "refund_cnt": 3,
+      "payment_cnt": 47,
+      "received_amount": 38423.85,
+      "received_amount_matched": 38423.85,
+      "ad_cost": 9771.44
+    },
+    {
+      "date": "2026-10-18",
+      "order_cnt_paid": 59,
+      "gmv_paid": 52915.73,
+      "refund_cnt": 2,
+      "payment_cnt": 44,
+      "received_amount": 31748.57,
+      "received_amount_matched": 31748.57,
+      "ad_cost": 14436.62
+    },
+    {
+      "date": "2026-10-19",
+      "order_cnt_paid": 37,
+      "gmv_paid": 33358.37,
+      "refund_cnt": 9,
+      "payment_cnt": 49,
+      "received_amount": 43155.42,
+      "received_amount_matched": 43155.42,
+      "ad_cost": 15581.2
+    },
+    {
+      "date": "2026-10-20",
+      "order_cnt_paid": 50,
+      "gmv_paid": 53013.0,
+      "refund_cnt": 4,
+      "payment_cnt": 45,
+      "received_amount": 34384.89,
+      "received_amount_matched": 34384.89,
+      "ad_cost": 11162.49
+    },
+    {
+      "date": "2026-10-21",
+      "order_cnt_paid": 46,
+      "gmv_paid": 37586.64,
+      "refund_cnt": 5,
+      "payment_cnt": 47,
+      "received_amount": 44651.17,
+      "received_amount_matched": 44651.17,
+      "ad_cost": 10228.38
+    },
+    {
+      "date": "2026-10-22",
+      "order_cnt_paid": 48,
+      "gmv_paid": 37063.84,
+      "refund_cnt": 4,
+      "payment_cnt": 38,
+      "received_amount": 31528.93,
+      "received_amount_matched": 31188.02,
+      "ad_cost": 10427.36
+    },
+    {
+      "date": "2026-10-23",
+      "order_cnt_paid": 39,
+      "gmv_paid": 24424.45,
+      "refund_cnt": 3,
+      "payment_cnt": 49,
+      "received_amount": 40157.83,
+      "received_amount_matched": 40157.83,
+      "ad_cost": 9411.51
+    },
+    {
+      "date": "2026-10-24",
+      "order_cnt_paid": 56,
+      "gmv_paid": 44766.74,
+      "refund_cnt": 3,
+      "payment_cnt": 63,
+      "received_amount": 47022.91,
+      "received_amount_matched": 47022.91,
+      "ad_cost": 6142.58
+    },
+    {
+      "date": "2026-10-25",
+      "order_cnt_paid": 64,
+      "gmv_paid": 47522.9,
+      "refund_cnt": 6,
+      "payment_cnt": 43,
+      "received_amount": 39464.11,
+      "received_amount_matched": 39464.11,
+      "ad_cost": 10540.05
+    },
+    {
+      "date": "2026-10-26",
+      "order_cnt_paid": 50,
+      "gmv_paid": 42238.71,
+      "refund_cnt": 3,
+      "payment_cnt": 58,
+      "received_amount": 41246.4,
+      "received_amount_matched": 41246.4,
+      "ad_cost": 9705.97
+    },
+    {
+      "date": "2026-10-27",
+      "order_cnt_paid": 46,
+      "gmv_paid": 39364.88,
+      "refund_cnt": 4,
+      "payment_cnt": 47,
+      "received_amount": 33111.79,
+      "received_amount_matched": 33111.79,
+      "ad_cost": 11218.02
+    },
+    {
+      "date": "2026-10-28",
+      "order_cnt_paid": 43,
+      "gmv_paid": 38437.31,
+      "refund_cnt": 5,
+      "payment_cnt": 44,
+      "received_amount": 34792.68,
+      "received_amount_matched": 34792.68,
+      "ad_cost": 11974.44
+    },
+    {
+      "date": "2026-10-29",
+      "order_cnt_paid": 48,
+      "gmv_paid": 28838.15,
+      "refund_cnt": 2,
+      "payment_cnt": 48,
+      "received_amount": 37668.38,
+      "received_amount_matched": 37668.38,
+      "ad_cost": 13675.76
+    },
+    {
+      "date": "2026-10-30",
+      "order_cnt_paid": 55,
+      "gmv_paid": 60145.85,
+      "refund_cnt": 5,
+      "payment_cnt": 51,
+      "received_amount": 32456.46,
+      "received_amount_matched": 32456.46,
+      "ad_cost": 11932.95
+    },
+    {
+      "date": "2026-10-31",
+      "order_cnt_paid": 60,
+      "gmv_paid": 47143.58,
+      "refund_cnt": 2,
+      "payment_cnt": 51,
+      "received_amount": 44718.08,
+      "received_amount_matched": 44718.08,
+      "ad_cost": 7696.59
+    },
+    {
+      "date": "2026-11-01",
+      "order_cnt_paid": 59,
+      "gmv_paid": 53447.32,
+      "refund_cnt": 7,
+      "payment_cnt": 48,
+      "received_amount": 39020.06,
+      "received_amount_matched": 39020.06,
+      "ad_cost": 12412.96
+    },
+    {
+      "date": "2026-11-02",
+      "order_cnt_paid": 43,
+      "gmv_paid": 41752.51,
+      "refund_cnt": 2,
+      "payment_cnt": 49,
+      "received_amount": 33533.19,
+      "received_amount_matched": 33533.19,
+      "ad_cost": 8970.37
+    },
+    {
+      "date": "2026-11-03",
+      "order_cnt_paid": 50,
+      "gmv_paid": 35277.62,
+      "refund_cnt": 3,
+      "payment_cnt": 48,
+      "received_amount": 30415.09,
+      "received_amount_matched": 30415.09,
+      "ad_cost": 6715.22
+    },
+    {
+      "date": "2026-11-04",
+      "order_cnt_paid": 52,
+      "gmv_paid": 43851.61,
+      "refund_cnt": 4,
+      "payment_cnt": 60,
+      "received_amount": 46483.03,
+      "received_amount_matched": 46328.34,
+      "ad_cost": 13561.19
+    },
+    {
+      "date": "2026-11-05",
+      "order_cnt_paid": 44,
+      "gmv_paid": 36802.34,
+      "refund_cnt": 3,
+      "payment_cnt": 54,
+      "received_amount": 44856.36,
+      "received_amount_matched": 44856.36,
+      "ad_cost": 4775.9
+    },
+    {
+      "date": "2026-11-06",
+      "order_cnt_paid": 41,
+      "gmv_paid": 32237.18,
+      "refund_cnt": 3,
+      "payment_cnt": 60,
+      "received_amount": 37839.92,
+      "received_amount_matched": 37430.4,
+      "ad_cost": 11007.14
+    },
+    {
+      "date": "2026-11-07",
+      "order_cnt_paid": 65,
+      "gmv_paid": 50404.23,
+      "refund_cnt": 8,
+      "payment_cnt": 49,
+      "received_amount": 47853.2,
+      "received_amount_matched": 47549.42,
+      "ad_cost": 8519.22
+    },
+    {
+      "date": "2026-11-08",
+      "order_cnt_paid": 73,
+      "gmv_paid": 42458.17,
+      "refund_cnt": 6,
+      "payment_cnt": 50,
+      "received_amount": 32554.78,
+      "received_amount_matched": 32554.78,
+      "ad_cost": 11651.59
+    },
+    {
+      "date": "2026-11-09",
+      "order_cnt_paid": 55,
+      "gmv_paid": 38251.87,
+      "refund_cnt": 3,
+      "payment_cnt": 53,
+      "received_amount": 40578.03,
+      "received_amount_matched": 40578.03,
+      "ad_cost": 14744.69
+    },
+    {
+      "date": "2026-11-10",
+      "order_cnt_paid": 45,
+      "gmv_paid": 36594.47,
+      "refund_cnt": 6,
+      "payment_cnt": 45,
+      "received_amount": 25397.11,
+      "received_amount_matched": 25397.11,
+      "ad_cost": 12958.25
+    },
+    {
+      "date": "2026-11-11",
+      "order_cnt_paid": 54,
+      "gmv_paid": 43374.22,
+      "refund_cnt": 5,
+      "payment_cnt": 55,
+      "received_amount": 33331.78,
+      "received_amount_matched": 33331.78,
+      "ad_cost": 10916.4
+    },
+    {
+      "date": "2026-11-12",
+      "order_cnt_paid": 55,
+      "gmv_paid": 49083.73,
+      "refund_cnt": 3,
+      "payment_cnt": 58,
+      "received_amount": 48234.66,
+      "received_amount_matched": 48234.66,
+      "ad_cost": 7408.89
+    },
+    {
+      "date": "2026-11-13",
+      "order_cnt_paid": 57,
+      "gmv_paid": 43576.58,
+      "refund_cnt": 3,
+      "payment_cnt": 60,
+      "received_amount": 37873.62,
+      "received_amount_matched": 37873.62,
+      "ad_cost": 13699.11
+    },
+    {
+      "date": "2026-11-14",
+      "order_cnt_paid": 57,
+      "gmv_paid": 60294.03,
+      "refund_cnt": 10,
+      "payment_cnt": 71,
+      "received_amount": 41973.19,
+      "received_amount_matched": 41311.41,
+      "ad_cost": 11822.45
+    },
+    {
+      "date": "2026-11-15",
+      "order_cnt_paid": 65,
+      "gmv_paid": 42951.78,
+      "refund_cnt": 1,
+      "payment_cnt": 52,
+      "received_amount": 53846.83,
+      "received_amount_matched": 53846.83,
+      "ad_cost": 18079.04
+    },
+    {
+      "date": "2026-11-16",
+      "order_cnt_paid": 57,
+      "gmv_paid": 48813.03,
+      "refund_cnt": 7,
+      "payment_cnt": 44,
+      "received_amount": 34894.52,
+      "received_amount_matched": 34894.52,
+      "ad_cost": 11762.37
+    },
+    {
+      "date": "2026-11-17",
+      "order_cnt_paid": 57,
+      "gmv_paid": 39514.99,
+      "refund_cnt": 6,
+      "payment_cnt": 62,
+      "received_amount": 44949.44,
+      "received_amount_matched": 44030.57,
+      "ad_cost": 7693.01
+    },
+    {
+      "date": "2026-11-18",
+      "order_cnt_paid": 54,
+      "gmv_paid": 34170.21,
+      "refund_cnt": 2,
+      "payment_cnt": 49,
+      "received_amount": 29774.37,
+      "received_amount_matched": 29774.37,
+      "ad_cost": 8379.46
+    },
+    {
+      "date": "2026-11-19",
+      "order_cnt_paid": 64,
+      "gmv_paid": 41635.35,
+      "refund_cnt": 4,
+      "payment_cnt": 51,
+      "received_amount": 34239.47,
+      "received_amount_matched": 34239.47,
+      "ad_cost": 4857.82
+    },
+    {
+      "date": "2026-11-20",
+      "order_cnt_paid": 53,
+      "gmv_paid": 34101.19,
+      "refund_cnt": 3,
+      "payment_cnt": 62,
+      "received_amount": 43037.43,
+      "received_amount_matched": 43037.43,
+      "ad_cost": 9090.49
+    },
+    {
+      "date": "2026-11-21",
+      "order_cnt_paid": 63,
+      "gmv_paid": 51795.95,
+      "refund_cnt": 2,
+      "payment_cnt": 58,
+      "received_amount": 35245.07,
+      "received_amount_matched": 35245.07,
+      "ad_cost": 15117.77
+    },
+    {
+      "date": "2026-11-22",
+      "order_cnt_paid": 71,
+      "gmv_paid": 66377.3,
+      "refund_cnt": 6,
+      "payment_cnt": 57,
+      "received_amount": 38857.39,
+      "received_amount_matched": 38696.06,
+      "ad_cost": 6032.54
+    },
+    {
+      "date": "2026-11-23",
+      "order_cnt_paid": 63,
+      "gmv_paid": 56467.05,
+      "refund_cnt": 4,
+      "payment_cnt": 57,
+      "received_amount": 38109.05,
+      "received_amount_matched": 38109.05,
+      "ad_cost": 6160.85
+    },
+    {
+      "date": "2026-11-24",
+      "order_cnt_paid": 60,
+      "gmv_paid": 47689.19,
+      "refund_cnt": 5,
+      "payment_cnt": 74,
+      "received_amount": 53467.03,
+      "received_amount_matched": 53467.03,
+      "ad_cost": 8979.31
+    },
+    {
+      "date": "2026-11-25",
+      "order_cnt_paid": 61,
+      "gmv_paid": 43053.34,
+      "refund_cnt": 3,
+      "payment_cnt": 61,
+      "received_amount": 54109.23,
+      "received_amount_matched": 54109.23,
+      "ad_cost": 8607.12
+    },
+    {
+      "date": "2026-11-26",
+      "order_cnt_paid": 60,
+      "gmv_paid": 57476.42,
+      "refund_cnt": 2,
+      "payment_cnt": 62,
+      "received_amount": 37771.82,
+      "received_amount_matched": 37771.82,
+      "ad_cost": 9719.82
+    },
+    {
+      "date": "2026-11-27",
+      "order_cnt_paid": 61,
+      "gmv_paid": 56401.82,
+      "refund_cnt": 4,
+      "payment_cnt": 56,
+      "received_amount": 43192.25,
+      "received_amount_matched": 43192.25,
+      "ad_cost": 12028.13
+    },
+    {
+      "date": "2026-11-28",
+      "order_cnt_paid": 79,
+      "gmv_paid": 70295.37,
+      "refund_cnt": 5,
+      "payment_cnt": 72,
+      "received_amount": 57197.37,
+      "received_amount_matched": 57197.37,
+      "ad_cost": 11173.44
+    },
+    {
+      "date": "2026-11-29",
+      "order_cnt_paid": 82,
+      "gmv_paid": 52379.35,
+      "refund_cnt": 7,
+      "payment_cnt": 59,
+      "received_amount": 45942.75,
+      "received_amount_matched": 45942.75,
+      "ad_cost": 7863.32
+    },
+    {
+      "date": "2026-11-30",
+      "order_cnt_paid": 60,
+      "gmv_paid": 41178.99,
+      "refund_cnt": 3,
+      "payment_cnt": 337,
+      "received_amount": 233661.07,
+      "received_amount_matched": 232613.53,
+      "ad_cost": 15399.4
+    }
+  ],
+  "anomalies": {
+    "summary": {
+      "漏回款": {
+        "cnt": 25,
+        "amount": 16209.25
+      },
+      "重复入账": {
+        "cnt": 20,
+        "amount": 13501.78
+      },
+      "短款差额": {
+        "cnt": 30,
+        "amount": 3163.36
+      },
+      "无主流水": {
+        "cnt": 15,
+        "amount": 11751.87
+      }
+    },
+    "total_cnt": 90,
+    "total_amount": 44626.26
+  },
+  "inventory": {
+    "stockout": [
+      {
+        "sku": "SKU-EL-004",
+        "sku_name": "智能运动手环",
+        "category": "3C数码",
+        "current_stock": 25,
+        "recent_units_14d": 68,
+        "avg_daily_sales": 4.8571,
+        "doi_days": 5.15,
+        "lead_time_days": 13,
+        "safety_stock_days": 39,
+        "stock_status": "断货风险"
+      },
+      {
+        "sku": "SKU-EL-007",
+        "sku_name": "高清网络摄像头",
+        "category": "3C数码",
+        "current_stock": 12,
+        "recent_units_14d": 62,
+        "avg_daily_sales": 4.4286,
+        "doi_days": 2.71,
+        "lead_time_days": 7,
+        "safety_stock_days": 30,
+        "stock_status": "断货风险"
+      },
+      {
+        "sku": "SKU-HM-007",
+        "sku_name": "免打孔置物架",
+        "category": "家居百货",
+        "current_stock": 27,
+        "recent_units_14d": 57,
+        "avg_daily_sales": 4.0714,
+        "doi_days": 6.63,
+        "lead_time_days": 17,
+        "safety_stock_days": 39,
+        "stock_status": "断货风险"
+      },
+      {
+        "sku": "SKU-HM-003",
+        "sku_name": "折叠收纳箱",
+        "category": "家居百货",
+        "current_stock": 20,
+        "recent_units_14d": 54,
+        "avg_daily_sales": 3.8571,
+        "doi_days": 5.19,
+        "lead_time_days": 13,
+        "safety_stock_days": 35,
+        "stock_status": "断货风险"
+      },
+      {
+        "sku": "SKU-EL-002",
+        "sku_name": "氮化镓快充充电器",
+        "category": "3C数码",
+        "current_stock": 12,
+        "recent_units_14d": 53,
+        "avg_daily_sales": 3.7857,
+        "doi_days": 3.17,
+        "lead_time_days": 8,
+        "safety_stock_days": 32,
+        "stock_status": "断货风险"
+      },
+      {
+        "sku": "SKU-BE-003",
+        "sku_name": "持妆粉底液",
+        "category": "美妆个护",
+        "current_stock": 24,
+        "recent_units_14d": 51,
+        "avg_daily_sales": 3.6429,
+        "doi_days": 6.59,
+        "lead_time_days": 17,
+        "safety_stock_days": 37,
+        "stock_status": "断货风险"
+      },
+      {
+        "sku": "SKU-EL-001",
+        "sku_name": "无线蓝牙降噪耳机",
+        "category": "3C数码",
+        "current_stock": 24,
+        "recent_units_14d": 50,
+        "avg_daily_sales": 3.5714,
+        "doi_days": 6.72,
+        "lead_time_days": 17,
+        "safety_stock_days": 40,
+        "stock_status": "断货风险"
+      },
+      {
+        "sku": "SKU-EL-006",
+        "sku_name": "87键机械键盘",
+        "category": "3C数码",
+        "current_stock": 17,
+        "recent_units_14d": 50,
+        "avg_daily_sales": 3.5714,
+        "doi_days": 4.76,
+        "lead_time_days": 12,
+        "safety_stock_days": 28,
+        "stock_status": "断货风险"
+      }
+    ],
+    "warning": [
+      {
+        "sku": "SKU-HM-001",
+        "sku_name": "北欧陶瓷马克杯",
+        "category": "家居百货",
+        "current_stock": 60,
+        "recent_units_14d": 50,
+        "avg_daily_sales": 3.5714,
+        "doi_days": 16.8,
+        "lead_time_days": 10,
+        "safety_stock_days": 25,
+        "stock_status": "库存预警"
+      },
+      {
+        "sku": "SKU-HM-002",
+        "sku_name": "真空保温杯500ml",
+        "category": "家居百货",
+        "current_stock": 80,
+        "recent_units_14d": 49,
+        "avg_daily_sales": 3.5,
+        "doi_days": 22.86,
+        "lead_time_days": 16,
+        "safety_stock_days": 31,
+        "stock_status": "库存预警"
+      },
+      {
+        "sku": "SKU-HM-006",
+        "sku_name": "香薰加湿器",
+        "category": "家居百货",
+        "current_stock": 63,
+        "recent_units_14d": 49,
+        "avg_daily_sales": 3.5,
+        "doi_days": 18.0,
+        "lead_time_days": 11,
+        "safety_stock_days": 26,
+        "stock_status": "库存预警"
+      },
+      {
+        "sku": "SKU-CL-002",
+        "sku_name": "高弹力运动袜",
+        "category": "服饰配件",
+        "current_stock": 60,
+        "recent_units_14d": 47,
+        "avg_daily_sales": 3.3571,
+        "doi_days": 17.87,
+        "lead_time_days": 11,
+        "safety_stock_days": 26,
+        "stock_status": "库存预警"
+      },
+      {
+        "sku": "SKU-EL-005",
+        "sku_name": "Type-C 六合一扩展坞",
+        "category": "3C数码",
+        "current_stock": 87,
+        "recent_units_14d": 47,
+        "avg_daily_sales": 3.3571,
+        "doi_days": 25.92,
+        "lead_time_days": 19,
+        "safety_stock_days": 34,
+        "stock_status": "库存预警"
+      },
+      {
+        "sku": "SKU-BE-001",
+        "sku_name": "氨基酸温和洁面乳",
+        "category": "美妆个护",
+        "current_stock": 53,
+        "recent_units_14d": 44,
+        "avg_daily_sales": 3.1429,
+        "doi_days": 16.86,
+        "lead_time_days": 10,
+        "safety_stock_days": 25,
+        "stock_status": "库存预警"
+      }
+    ],
+    "slow_loss": [
+      {
+        "sku": "SKU-BB-005",
+        "sku_name": "儿童电动牙刷",
+        "refund_rate": 0.3117,
+        "acos": 3.5,
+        "margin_rate": 0.5028,
+        "doi_days": 89.6,
+        "ad_cost": 55549.2,
+        "attributed_gmv": 15871.2
+      },
+      {
+        "sku": "SKU-BB-006",
+        "sku_name": "学步推车",
+        "refund_rate": 0.3115,
+        "acos": 3.5,
+        "margin_rate": 0.541,
+        "doi_days": 89.09,
+        "ad_cost": 19918.5,
+        "attributed_gmv": 5691.0
+      },
+      {
+        "sku": "SKU-BB-003",
+        "sku_name": "宝宝辅食碗套装",
+        "refund_rate": 0.3125,
+        "acos": 3.5,
+        "margin_rate": 0.5065,
+        "doi_days": 89.25,
+        "ad_cost": 62343.79,
+        "attributed_gmv": 17812.63
+      },
+      {
+        "sku": "SKU-BB-001",
+        "sku_name": "婴儿爬行垫",
+        "refund_rate": 0.3158,
+        "acos": 3.5,
+        "margin_rate": 0.4546,
+        "doi_days": 89.76,
+        "ad_cost": 43526.98,
+        "attributed_gmv": 12436.28
+      },
+      {
+        "sku": "SKU-OD-004",
+        "sku_name": "便携瑜伽垫",
+        "refund_rate": 0.3095,
+        "acos": 3.5,
+        "margin_rate": 0.5013,
+        "doi_days": 89.76,
+        "ad_cost": 266568.99,
+        "attributed_gmv": 76162.45
+      },
+      {
+        "sku": "SKU-BE-006",
+        "sku_name": "防晒喷雾SPF50",
+        "refund_rate": 0.3036,
+        "acos": 3.5,
+        "margin_rate": 0.5495,
+        "doi_days": 89.9,
+        "ad_cost": 149906.17,
+        "attributed_gmv": 42830.4
+      }
+    ]
+  },
+  "ad_analysis": {
+    "overall_acos": 0.3443,
+    "overall_roi": 2.9043,
+    "overall_cvr": 0.0209,
+    "by_channel": [
+      {
+        "channel": "Amazon",
+        "ad_cost": 320796.02,
+        "attributed_gmv": 896590.73,
+        "acos": 0.3578,
+        "cvr": 0.0202
+      },
+      {
+        "channel": "Ozon",
+        "ad_cost": 321222.81,
+        "attributed_gmv": 972803.54,
+        "acos": 0.3302,
+        "cvr": 0.0215
+      },
+      {
+        "channel": "独立站",
+        "ad_cost": 324415.92,
+        "attributed_gmv": 937419.39,
+        "acos": 0.3461,
+        "cvr": 0.021
+      }
+    ]
+  },
+  "qc": {
+    "sql_vs_python_match": true,
+    "diff_items": [],
+    "checked_items": [
+      "异常·漏回款·ID 集合（25 条）",
+      "异常·重复入账·ID 集合（20 条）",
+      "异常·短款差额·ID 集合（30 条）",
+      "异常·无主流水·ID 集合（15 条）",
+      "订单级回款聚合 4400 单（笔数/回款/佣金/差额）",
+      "KPI 21 项（金额/比率/行数）",
+      "分渠道 9 项 × 3 渠道",
+      "91 天每日趋势 × 8 字段",
+      "40 SKU 库存 × 8 字段",
+      "JOIN 翻倍坑（错误明细 JOIN vs 正确 pay_agg 聚合）",
+      "R6·received_total_all == received_total + 无主流水金额",
+      "R6·SUM(daily.received_amount) == received_total_all",
+      "R6·SUM(daily.received_amount_matched) == received_total",
+      "§4.1·settlement_gap == 漏回款 + 短款 - 重复入账超额",
+      "§6·分渠道 GMV 之和 == 总 GMV",
+      "R8·库存分层 8 / 6 / 6 / 20"
+    ],
+    "join_pitfall_guard": {
+      "gmv_naive_join": 3559192.99,
+      "gmv_correct": 3545691.21,
+      "inflate_rate": 0.0038
+    }
+  }
+}
